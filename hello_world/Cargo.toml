@@ -3,4 +3,11 @@ name = "hello_world"
 version = "0.1.0"
 edition = "2024"
 
+[[bin]]
+name = "Section1Project"
+path = "src/Section1Project.rs"
+
+[[bin]]
+name = "Section2Project"
+path = "src/Section2Project.rs"
 [dependencies]
