@@ -1,4 +1,5 @@
-const TAX_RATE: f64 = 10.00;
+type TAX = f64;
+const TAX_RATE: TAX = 10.00;
 
 fn main() {
     let apples: f64 = 50.00; // Since there is no auto promotion to bigger data types like in Java we have to use floats here
