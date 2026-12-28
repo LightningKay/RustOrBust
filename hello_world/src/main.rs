@@ -1,3 +1,4 @@
+#![allow(unused_variables)] // Directive applies to the whole file
 type TAX = f64;
 const TAX_RATE: TAX = 10.00;
 
@@ -13,6 +14,7 @@ fn main() {
     _total += 10.00;
 
     // Scoping
+    #[allow(unused_variables)]// directives
     {
         let guava: f64 = 30.00;
         let guava_cost: f64 = 3.00;
@@ -22,6 +24,7 @@ fn main() {
         let tax: f64 = ((apples * apple_cost) + (oranges * orange_cost) + (guava * guava_cost)) * (TAX_RATE/100.00);
         println!("This is the tax to be collected {tax}");
         let total_cost: f64 = (apples * apple_cost) + (oranges * orange_cost) + (guava * guava_cost) + tax;
+        let unused_variable = 10;
         println!("This is this total cost {total_cost}");
     }
 
