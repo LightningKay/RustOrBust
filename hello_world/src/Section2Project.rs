@@ -3,7 +3,7 @@
 
 const TOUCHDOWN_POINTS: i32 = 6;
 
-fn main(){
+fn main() {
     let season: &str = "Winter";
     let mut point_scored = 28;
     point_scored = 35;
@@ -13,5 +13,8 @@ fn main(){
 
     let favorite_beverage = "Red Bull";
 
-    println!("{0} {1} {2} {3}", season, point_scored, event_time, TOUCHDOWN_POINTS);
+    println!(
+        "{0} {1} {2} {3}",
+        season, point_scored, event_time, TOUCHDOWN_POINTS
+    );
 }
