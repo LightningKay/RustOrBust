@@ -10,4 +10,8 @@ path = "src/Section1Project.rs"
 [[bin]]
 name = "Section2Project"
 path = "src/Section2Project.rs"
+
+[[bin]]
+name = "Section3Project"
+path = "src/Section3Project.rs"
 [dependencies]
