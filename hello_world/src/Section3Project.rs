@@ -37,4 +37,46 @@ fn main(){
 
     println!("{}", true == true);
     println!("{}", true != false);
+
+    // char
+    let curr_char = 'B';
+    let emoji = '😂';
+
+    println!("Curr char is alphabetic - {}", curr_char.is_alphabetic());
+    println!("Emoji is alphabetic - {}", emoji.is_alphabetic());
+
+    println!("Curr char is upper case - {}", curr_char.is_uppercase());
+    println!("Curr char is lower case - {}", curr_char.is_lowercase());
+    println!("Emoji is upper case - {}", emoji.is_uppercase());
+    println!("Emoji is lower case - {}", emoji.is_lowercase());
+
+    // Array
+    let mut numbers: [i8; 6] = [1,2,3,4,5,6]; // mutable array
+    let seasons: [&str; 4] = ["Spring","Summer", "Fall", "Winter"];
+
+    // Traits
+    println!("{numbers:?}");
+    println!("{:#?}", seasons);// Debug trait pretty print
+
+    // Debug Macro
+    dbg!(seasons);
+
+    //Tuples
+    let employee = ("Molly", 32, "Marketing", true, 3.14);
+    let name = employee.0;
+    let age = employee.1;
+    let role = employee.2;
+
+    println!("The name is {name} and the age is {age} and the role is {role}");
+
+    let (name_1, age_1, role_1, bool_1, float_1) = employee;
+    println!("The name is {name_1} and the age is {age_1} and the role is {role_1}");
+
+    println!("{employee:#?}");
+
+    dbg!(employee);
+
+    // Ranges
+
+
 }
