@@ -24,4 +24,17 @@ fn main(){
     // Learning about booleans
     let flag = true;
     println!("{}", !true);
+
+    // Equality and inequality
+    println!("{}", "Coke" == "Pepsi");
+    println!("{}", "Coke" == "coke");
+    println!("{}", "Coke" == "Coke ");
+    println!("{}", "Coke" == "Coke");
+
+    println!("{}", 1 == 1);
+
+    println!("{}", 1.0 == 1 as f64);
+
+    println!("{}", true == true);
+    println!("{}", true != false);
 }
